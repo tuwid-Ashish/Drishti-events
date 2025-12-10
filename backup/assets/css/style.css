@@ -1,0 +1,195 @@
+/* Variables */
+:root {
+    --primary-color: #C9A961;
+    /* Gold */
+    --secondary-color: #4A1F2C;
+    /* Deep Burgundy/Maroon */
+    --dark-bg: #1a1a1a;
+    /* Almost Black */
+    --text-dark: #333333;
+    --text-light: #ffffff;
+    --text-muted: #6c757d;
+    --font-heading: 'Playfair Display', serif;
+    --font-body: 'Lato', sans-serif;
+}
+
+/* General Styles */
+body {
+    font-family: var(--font-body);
+    color: var(--text-dark);
+    line-height: 1.6;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: var(--font-heading);
+    font-weight: 700;
+}
+
+.text-gold {
+    color: var(--primary-color) !important;
+}
+
+.bg-black {
+    background-color: var(--dark-bg) !important;
+}
+
+/* Navbar */
+.navbar {
+    background-color: var(--dark-bg);
+    padding: 1rem 0;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.navbar-brand .brand-text {
+    font-family: var(--font-heading);
+    font-size: 1.5rem;
+    letter-spacing: 2px;
+    color: var(--primary-color);
+    font-weight: 700;
+}
+
+.nav-link {
+    font-weight: 400;
+    text-transform: capitalize;
+    letter-spacing: 0.5px;
+    font-size: 0.95rem;
+    padding: 0.5rem 1rem !important;
+    color: #fff !important;
+    transition: color 0.3s ease;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: var(--primary-color) !important;
+}
+
+/* Buttons */
+.btn-gold {
+    background-color: var(--primary-color);
+    color: #000;
+    border: 2px solid var(--primary-color);
+    border-radius: 4px;
+    padding: 0.6rem 1.8rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.btn-gold:hover {
+    background-color: transparent;
+    color: var(--primary-color);
+    border-color: var(--primary-color);
+}
+
+.btn-outline-light {
+    border-radius: 4px;
+    padding: 0.6rem 1.8rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border-width: 2px;
+    font-weight: 600;
+}
+
+.btn-outline-light:hover {
+    background-color: #fff;
+    color: #000;
+}
+
+.btn-dark {
+    background-color: var(--dark-bg);
+    border-radius: 4px;
+    padding: 0.6rem 1.8rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-weight: 600;
+}
+
+.btn-outline-dark {
+    border-radius: 4px;
+    padding: 0.6rem 1.8rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border-width: 2px;
+    font-weight: 600;
+}
+
+/* Hero Section */
+.hero-section {
+    height: 100vh;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    margin-top: -76px;
+}
+
+/* Section Titles */
+.section-title {
+    position: relative;
+    display: inline-block;
+    padding-bottom: 15px;
+}
+
+.section-title::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    \n width: 60px;
+    height: 3px;
+    background-color: var(--primary-color);
+}
+
+#about-snippet .section-title::after {
+    left: 0;
+    transform: none;
+}
+
+/* Service Cards */
+.service-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    overflow: hidden;
+}
+
+.service-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 1rem 3rem rgba(0, 0, 0, .175) !important;
+}
+
+.service-card img {
+    height: 250px;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.service-card:hover img {
+    transform: scale(1.1);
+}
+
+/* Footer */
+footer a:hover {
+    color: var(--primary-color) !important;
+}
+
+.social-links a {
+    width: 40px;
+    height: 40px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 50%;
+    transition: all 0.3s ease;
+}
+
+.social-links a:hover {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+}
